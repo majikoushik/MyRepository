@@ -1,0 +1,499 @@
+{
+  "settings": {
+    "default_duration": 43.0,
+    "default_effect": "auto",
+    "crossfade": 0.6,
+    "codec": "libx264",
+    "audio_codec": "aac",
+    "bitrate": "12000k",
+    "music_volume": 0.08,
+    "audio_tail": 0.6,
+    "tts": {
+      "default_profile": "normal",
+      "profiles": {
+        "slow": {
+          "voice": "en-US-GuyNeural",
+          "rate": "-6%",
+          "volume": "+0%",
+          "pitch": "+0Hz"
+        },
+        "normal": {
+          "voice": "en-US-GuyNeural",
+          "rate": "+0%",
+          "volume": "+0%",
+          "pitch": "+0Hz"
+        },
+        "high": {
+          "voice": "en-US-GuyNeural",
+          "rate": "+3%",
+          "volume": "+0%",
+          "pitch": "+0Hz"
+        },
+        "cta": {
+          "voice": "en-US-GuyNeural",
+          "rate": "+6%",
+          "volume": "+0%",
+          "pitch": "+0Hz"
+        },
+        "impact_slow": {
+          "voice": "en-US-JennyNeural",
+          "rate": "-6%",
+          "volume": "+0%",
+          "pitch": "+0Hz"
+        },
+        "impact_normal": {
+          "voice": "en-US-JennyNeural",
+          "rate": "+0%",
+          "volume": "+0%",
+          "pitch": "+0Hz"
+        },
+        "impact_high": {
+          "voice": "en-US-JennyNeural",
+          "rate": "+3%",
+          "volume": "+0%",
+          "pitch": "+0Hz"
+        },
+        "impact_cta": {
+          "voice": "en-US-JennyNeural",
+          "rate": "+6%",
+          "volume": "+0%",
+          "pitch": "+0Hz"
+        }
+      }
+    }
+  },
+  "slides": [
+    {
+      "image": "01_title.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "zoom_intensity": 0.09,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "high"
+    },
+    {
+      "image": "02_gap.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom_intensity": 0.12,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "impact_normal"
+    },
+    {
+      "image": "03_truth.png",
+      "effect": "zoom_out",
+      "focus": [
+        0.65,
+        0.5
+      ],
+      "zoom_intensity": 0.06,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "slow"
+    },
+    {
+      "image": "04_big_idea.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.5,
+        0.55
+      ],
+      "zoom_intensity": 0.09,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "slow"
+    },
+    {
+      "image": "05_what_aie_does.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.7,
+        0.5
+      ],
+      "zoom_intensity": 0.06,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "normal"
+    },
+    {
+      "image": "06_roadmap.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom_intensity": 0.06,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "normal"
+    },
+    {
+      "image": "07_hidden_moat.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom_intensity": 0.09,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "normal"
+    },
+    {
+      "image": "08_skill_transfer.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom_intensity": 0.06,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "normal"
+    },
+    {
+      "image": "09_70_30_rule.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom_intensity": 0.12,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "high"
+    },
+    {
+      "image": "10_unlearn.png",
+      "effect": "zoom_out",
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "zoom_intensity": 0.06,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "normal"
+    },
+    {
+      "image": "11_you_vs_bootcamp.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.7,
+        0.55
+      ],
+      "zoom_intensity": 0.06,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "normal"
+    },
+    {
+      "image": "12_self_assessment.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom_intensity": 0.06,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "normal"
+    },
+    {
+      "image": "13_tier_trap.png",
+      "effect": "zoom_out",
+      "focus": [
+        0.6,
+        0.45
+      ],
+      "zoom_intensity": 0.12,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "impact_slow"
+    },
+    {
+      "image": "14_skill_pyramid.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom_intensity": 0.06,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "normal"
+    },
+    {
+      "image": "15_five_skills.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom_intensity": 0.09,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "normal"
+    },
+    {
+      "image": "16_what_to_skip.png",
+      "effect": "zoom_out",
+      "focus": [
+        0.4,
+        0.5
+      ],
+      "zoom_intensity": 0.06,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "normal"
+    },
+    {
+      "image": "17_modern_stack.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.2,
+        0.5
+      ],
+      "zoom_intensity": 0.06,
+      "pan_intensity": 0.6,
+      "parallax_intensity": 0.0,
+      "tts_profile": "slow"
+    },
+    {
+      "image": "18_tool_landscape.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom_intensity": 0.06,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "slow"
+    },
+    {
+      "image": "19_30_30_30.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.2,
+        0.5
+      ],
+      "zoom_intensity": 0.09,
+      "pan_intensity": 0.6,
+      "parallax_intensity": 0.0,
+      "tts_profile": "high"
+    },
+    {
+      "image": "20_phase1.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom_intensity": 0.06,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "normal"
+    },
+    {
+      "image": "21_phase2.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.6,
+        0.5
+      ],
+      "zoom_intensity": 0.12,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "high"
+    },
+    {
+      "image": "22_phase3.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom_intensity": 0.06,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "normal"
+    },
+    {
+      "image": "23_the_project.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom_intensity": 0.09,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "normal"
+    },
+    {
+      "image": "24_weekly_cadence.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom_intensity": 0.06,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "high"
+    },
+    {
+      "image": "25_portfolio_vs_certs.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.6,
+        0.5
+      ],
+      "zoom_intensity": 0.06,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "normal"
+    },
+    {
+      "image": "26_production_edge.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom_intensity": 0.06,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "slow"
+    },
+    {
+      "image": "27_document_failures.png",
+      "effect": "zoom_out",
+      "focus": [
+        0.5,
+        0.55
+      ],
+      "zoom_intensity": 0.06,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "normal"
+    },
+    {
+      "image": "28_pick_a_lane.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom_intensity": 0.06,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "normal"
+    },
+    {
+      "image": "29_domain_arbitrage.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom_intensity": 0.12,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "normal"
+    },
+    {
+      "image": "30_reframe_resume.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom_intensity": 0.06,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "normal"
+    },
+    {
+      "image": "31_bifurcation.png",
+      "effect": "zoom_out",
+      "focus": [
+        0.55,
+        0.5
+      ],
+      "zoom_intensity": 0.09,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "impact_slow"
+    },
+    {
+      "image": "32_salary.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.6,
+        0.5
+      ],
+      "zoom_intensity": 0.12,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "impact_slow"
+    },
+    {
+      "image": "33_traps.png",
+      "effect": "zoom_out",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom_intensity": 0.06,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "impact_normal"
+    },
+    {
+      "image": "34_7day_kit.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom_intensity": 0.09,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "high"
+    },
+    {
+      "image": "35_recap.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom_intensity": 0.12,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "slow"
+    },
+    {
+      "image": "36_cta.png",
+      "effect": "zoom_in",
+      "focus": [
+        0.5,
+        0.55
+      ],
+      "zoom_intensity": 0.12,
+      "pan_intensity": 0.0,
+      "parallax_intensity": 0.0,
+      "tts_profile": "cta"
+    }
+  ]
+}
